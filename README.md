@@ -9,3 +9,7 @@ Core VLC dual-display playback in progress.
 ## Sync
 
 Use Sync Param to apply a constant offset (seconds) between video and VSA tone timing.
+
+## Playlist
+
+Drag and drop rows to reorder cues. Right-click to add or remove items.
