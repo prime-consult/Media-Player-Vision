@@ -13,3 +13,7 @@ Use Sync Param to apply a constant offset (seconds) between video and VSA tone t
 ## Playlist
 
 Drag and drop rows to reorder cues. Right-click to add or remove items.
+
+## Transport
+
+Play, pause, and stop control both VLC players and active VSA projects.
