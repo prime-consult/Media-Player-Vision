@@ -17,3 +17,7 @@ Drag and drop rows to reorder cues. Right-click to add or remove items.
 ## Transport
 
 Play, pause, and stop control both VLC players and active VSA projects.
+
+## Packaging
+
+Build with `pyinstaller app.spec` after installing VLC.
