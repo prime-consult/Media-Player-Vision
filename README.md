@@ -21,3 +21,7 @@ Play, pause, and stop control both VLC players and active VSA projects.
 ## Packaging
 
 Build with `pyinstaller app.spec` after installing VLC.
+
+## Notes
+
+Tone detection requires a VB-Cable input device named with CABLE.
