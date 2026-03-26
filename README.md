@@ -27,3 +27,5 @@ Build with `pyinstaller app.spec` after installing VLC.
 Tone detection requires a VB-Cable input device named with CABLE.
 
 Secondary monitors are preferred for the fullscreen external canvas when available.
+
+Use Set Placeholder to choose an idle image for the preview pane.
